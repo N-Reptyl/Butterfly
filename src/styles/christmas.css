@@ -84,10 +84,10 @@
 .christmas-theme .site-footer__watermark {
   opacity: 1;
   background-image:
-    radial-gradient(circle at 18px 24px, rgb(255 255 246 / 0.10) 1.5px, transparent 2px),
-    radial-gradient(circle at 74px 62px, rgb(255 255 246 / 0.07) 1px, transparent 1.5px),
-    radial-gradient(circle at 120px 14px, rgb(255 255 246 / 0.08) 2px, transparent 2.5px),
-    radial-gradient(circle at 46px 98px, rgb(255 255 246 / 0.06) 1px, transparent 1.5px);
+    radial-gradient(circle at 18px 24px, rgb(255 255 246) 1.5px, transparent 2px),
+    radial-gradient(circle at 74px 62px, rgb(255 255 246) 1px, transparent 1.5px),
+    radial-gradient(circle at 120px 14px, rgb(255 255 246) 2px, transparent 2.5px),
+    radial-gradient(circle at 46px 98px, rgb(255 255 246) 1px, transparent 1.5px);
   background-size: 140px 120px, 110px 90px, 170px 150px, 90px 130px;
   -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 85%);
           mask-image: linear-gradient(to bottom, #000 0%, transparent 85%);

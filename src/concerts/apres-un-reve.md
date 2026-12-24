@@ -20,7 +20,7 @@ images:
   - "/images/concerts/apres-un-reve/affiche.png"
 cta: { label: "Découvrir", url: "/concerts/apres-un-reve/" }
 layout: "layouts/concert.njk"
-program_gallery_dir: ""
+program_gallery_dir: "/images/concerts/apres-un-reve/programme"
 gallery_photos_dir: "/images/concerts/apres-un-reve/galerie"
-program_pdf: ""
+program_pdf: "/docs/concerts/apres-un-reve/note.pdf"
 ---

@@ -184,7 +184,7 @@ eleventyImport:
 		
 		{% set items = collections.concertsPast %}
 		{% set total = items | length %}
-		{% set totalOnRow = 4 %}
+		{% set totalOnRow = 5 %}
 		{% set firstRowCount = total % totalOnRow %}
 		
 		<div class="border-r-2 border-b-2 border-white">
@@ -204,7 +204,7 @@ eleventyImport:
 			{% if loop.index0 >= firstRowCount %}
 			{% set rel = loop.index0 - firstRowCount %}
 			{% if rel % totalOnRow == 0 %}
-			<div class="grid grid-cols-1 md:grid-cols-4 gap-0 md:gap-0">
+			<div class="grid grid-cols-1 md:grid-cols-5 gap-0 md:gap-0">
 				{% endif %}
 				
 				<div class="border-t-2 border-l-2 border-white hover:border-white/80 transition">
